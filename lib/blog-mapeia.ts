@@ -16,8 +16,8 @@ export const MAPA_DO_CODIGO: Guide = {
         title: "Leia antes: o limite deste guia",
         note: true,
         blocks: [
-          { k: 'p', v: "Nada foi instalado nem executado na produção deste guia. Tudo vem do [README do Graphify](https://github.com/Graphify-Labs/graphify) (ramo v8) e da página do pacote no PyPI, abertos em 18/11/2026. Afirmações do README estão marcadas [REPO]. Comandos mudam: reconfira no README antes de rodar." },
-          { k: 'p', v: "Crédito e independência: o Graphify é um projeto da Graphify Labs, com licença Apache-2.0. Este guia é independente, sem vínculo com a Graphify Labs, e não usa o logo do projeto. Não prometo economia de tokens: o número de \"80%\" que aparece no README é da versão Graphify Cloud, não da ferramenta aberta, e não foi medido por nós." },
+          { k: 'p', v: "Nada foi instalado nem executado na produção deste guia. Tudo vem do [README do Graphify](https://github.com/Graphify-Labs/graphify) (ramo v8) e da página do pacote no PyPI, conferidos em 01/12/2026. Afirmações do README estão marcadas [REPO]. Comandos mudam: reconfira no README antes de rodar." },
+          { k: 'p', v: "Crédito e independência: o Graphify é um projeto da Graphify Labs, com licença Apache-2.0. Este guia é independente, sem vínculo com a Graphify Labs, e não usa o logo do projeto. Não prometo economia de tokens: o README da ferramenta não traz nenhum número de economia e nós não medimos nenhum ganho." },
         ],
       },
       {
@@ -31,7 +31,7 @@ export const MAPA_DO_CODIGO: Guide = {
         n: '1',
         title: "Antes de instalar: confira em 3 minutos",
         blocks: [
-          { k: 'ol', start: 1, items: ["Escolha um projeto pequeno e sem segredos (chaves, senhas, dados de cliente). Comece numa cópia.", "Requisitos: Python 3.11 ou mais novo (o PyPI diz 3.11 ou mais novo e menor que 3.15) e o `uv` (recomendado) ou o `pipx` [REPO]. Atenção: o repertório antigo dizia Python 3.10; hoje o README e o PyPI dizem 3.11.", "Leia o README e o que o instalador escreve. O README diz que o comando específico do Claude Code \"writes a small config file\" e remete à página \"Always-on setup\" (docs.graphify.com) para a lista exata de arquivos. Não afirmo quais arquivos são: confira lá.", "Nome do pacote: é `graphifyy`, com dois y [REPO]. O comando que você usa depois é `graphify`.", "Se o projeto tem documentos, PDFs ou imagens, faça a seção 2 antes da seção 3. O `/graphify .` manda esses arquivos ao modelo de IA [REPO]."] },
+          { k: 'ol', start: 1, items: ["Escolha um projeto pequeno e sem segredos (chaves, senhas, dados de cliente). Comece numa cópia.", "Requisitos: Python 3.11.5 até 3.14 (o PyPI diz `>=3.11.5,<3.15`) e o `uv` (recomendado) ou o `pipx` [REPO]. Atenção: o repertório antigo dizia Python 3.10; hoje o PyPI pede 3.11.5 até 3.14.", "Leia o README e o que o instalador escreve. O README diz que o comando específico do Claude Code \"writes a small config file\" e remete à página \"Always-on setup\" (docs.graphify.com) para a lista exata de arquivos. Não afirmo quais arquivos são: confira lá.", "Nome do pacote: é `graphifyy`, com dois y [REPO]. O comando que você usa depois é `graphify`.", "Se o projeto tem documentos, PDFs ou imagens, faça a seção 2 antes da seção 3. O `/graphify .` manda esses arquivos ao modelo de IA [REPO]."] },
         ],
       },
       {
@@ -75,7 +75,7 @@ export const MAPA_DO_CODIGO: Guide = {
       {
         title: "Resumo para guardar",
         blocks: [
-          { k: 'ol', start: 1, items: ["O Graphify transforma o código num grafo: pontos e ligações.", "O código é lido no seu computador, sem IA.", "Cada ligação vem marcada como escrita (EXTRACTED) ou deduzida (INFERRED).", "Documentos, PDFs e imagens vão ao modelo; para só código, use code-only.", "Há um hook no Claude Code: veja com /hooks e remova com graphify uninstall.", "Sem promessa de economia: o 80% do README é da versão Cloud."] },
+          { k: 'ol', start: 1, items: ["O Graphify transforma o código num grafo: pontos e ligações.", "O código é lido no seu computador, sem IA.", "Cada ligação vem marcada como escrita (EXTRACTED) ou deduzida (INFERRED).", "Documentos, PDFs e imagens vão ao modelo; para só código, use code-only.", "Há um hook no Claude Code: veja com /hooks e remova com graphify uninstall.", "Sem promessa de economia: não medimos nenhum ganho e o README não promete número."] },
         ],
       },
       {
@@ -98,8 +98,8 @@ export const MAPA_DO_CODIGO: Guide = {
         title: "Read first: the limits of this guide",
         note: true,
         blocks: [
-          { k: 'p', v: "Nothing was installed or run in the production of this guide. Everything comes from the [Graphify README](https://github.com/Graphify-Labs/graphify) (v8 branch) and the package page on PyPI, opened on November 18, 2026. Claims from the README are marked [REPO]. Commands change: recheck the README before running." },
-          { k: 'p', v: "Credit and independence: Graphify is a Graphify Labs project, licensed under Apache-2.0. This guide is independent, has no affiliation with Graphify Labs, and does not use the project's logo. I do not promise token savings: the \"80%\" figure that appears in the README belongs to the Graphify Cloud version, not to the open tool, and was not measured by us." },
+          { k: 'p', v: "Nothing was installed or run in the production of this guide. Everything comes from the [Graphify README](https://github.com/Graphify-Labs/graphify) (v8 branch) and the package page on PyPI, checked on December 1, 2026. Claims from the README are marked [REPO]. Commands change: recheck the README before running." },
+          { k: 'p', v: "Credit and independence: Graphify is a Graphify Labs project, licensed under Apache-2.0. This guide is independent, has no affiliation with Graphify Labs, and does not use the project's logo. I do not promise token savings: the tool's README gives no savings figure and we did not measure any gain." },
         ],
       },
       {
@@ -113,7 +113,7 @@ export const MAPA_DO_CODIGO: Guide = {
         n: '1',
         title: "Before installing: check in 3 minutes",
         blocks: [
-          { k: 'ol', start: 1, items: ["Pick a small project with no secrets (keys, passwords, client data). Start on a copy.", "Requirements: Python 3.11 or newer (PyPI says 3.11 or newer and below 3.15) and `uv` (recommended) or `pipx` [REPO]. Note: the old repertoire said Python 3.10; today the README and PyPI say 3.11.", "Read the README and what the installer writes. The README says the Claude Code specific command \"writes a small config file\" and points to the \"Always-on setup\" page (docs.graphify.com) for the exact list of files. I do not state which files they are: check there.", "Package name: it is `graphifyy`, with two y's [REPO]. The command you use afterwards is `graphify`.", "If the project has documents, PDFs or images, do section 2 before section 3. `/graphify .` sends those files to the AI model [REPO]."] },
+          { k: 'ol', start: 1, items: ["Pick a small project with no secrets (keys, passwords, client data). Start on a copy.", "Requirements: Python 3.11.5 up to 3.14 (PyPI says `>=3.11.5,<3.15`) and `uv` (recommended) or `pipx` [REPO]. Note: the old repertoire said Python 3.10; today PyPI asks for 3.11.5 up to 3.14.", "Read the README and what the installer writes. The README says the Claude Code specific command \"writes a small config file\" and points to the \"Always-on setup\" page (docs.graphify.com) for the exact list of files. I do not state which files they are: check there.", "Package name: it is `graphifyy`, with two y's [REPO]. The command you use afterwards is `graphify`.", "If the project has documents, PDFs or images, do section 2 before section 3. `/graphify .` sends those files to the AI model [REPO]."] },
         ],
       },
       {
@@ -157,7 +157,7 @@ export const MAPA_DO_CODIGO: Guide = {
       {
         title: "Keep this in mind",
         blocks: [
-          { k: 'ol', start: 1, items: ["Graphify turns the code into a graph: points and connections.", "The code is read on your computer, without AI.", "Each connection is marked as written (EXTRACTED) or deduced (INFERRED).", "Documents, PDFs and images go to the model; for code only, use code-only.", "There is a hook in Claude Code: see it with /hooks and remove it with graphify uninstall.", "No savings promise: the README's 80% belongs to the Cloud version."] },
+          { k: 'ol', start: 1, items: ["Graphify turns the code into a graph: points and connections.", "The code is read on your computer, without AI.", "Each connection is marked as written (EXTRACTED) or deduced (INFERRED).", "Documents, PDFs and images go to the model; for code only, use code-only.", "There is a hook in Claude Code: see it with /hooks and remove it with graphify uninstall.", "No savings promise: we did not measure any gain and the README promises no figure."] },
         ],
       },
       {
